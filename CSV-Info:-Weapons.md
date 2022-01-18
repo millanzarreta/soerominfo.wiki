@@ -16,7 +16,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The name of the Weapon. This is the name displayed in the game in the menus and texts that refer to this weapon.
 
 - **Attack Power**
-> The base attack power of the Weapon. The higher the value, the greater the damage, although the final damage will depend on the attack charge power level, the enemy defense, and a random variance up or down of 25%.
+> The base attack power of the Weapon. The higher the value, the greater the damage, although the final damage will depend on the attack charge power level, the enemy defense, a random variance up or down of 25%, and other factors.
 
 - **Familie**
 > Value that indicates to which family the Weapon belongs. **$00** for *Sword*, **$02** for *Axe*, **$04** for *Spear*, and **$06** for *Bazooka*.
