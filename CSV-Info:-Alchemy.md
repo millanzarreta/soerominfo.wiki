@@ -19,7 +19,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The description of the Alchemy formula.
 
 - **Spell Might Value**
-> The base power of the Alchemy formula. The higher the value, the greater the damage, although the final damage will depend on the level of the formula.
+> The base power of the Alchemy formula. The higher the value, the greater the effect (damage/healing), although the final effect usually will depend on the level of the formula.
 
 - **TargetFlags**
 > Flag that determines who this spell can be cast on. Really funny and unexpected things can happen if this parameter is changed! (also some bugs)
