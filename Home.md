@@ -18,6 +18,9 @@ The CSV format is a delimited text file that uses a comma (*,*) to separate valu
 
 All the rows of the generated CSV files have the same number of columns. The first row of the CSV file contains the identification name of each data column, while the following rows already contain the data extracted from the ROM.
 
+This format has been chosen for the data extraction due to its ease of use and viewing (it can be easily opened with any spreadsheet editor). It is also very easy to make comparisons between two CSVs from different ROMs, using various existing programs that allow you to compare CSV files, or even web applications that allow you to make such a comparison online. To facilitate the comparison of Hack ROMs and to be able to easily see what data has been modified, the CSV data already extracted for the original ROMs (unheadered) is provided in the repository so that they can be used as a basis for 
+comparison.
+
 ## CSV Extracted Data Description
 The information extracted in each of the fields of all the CSVs is detailed below:
 - [ROM File](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-ROM-File)
