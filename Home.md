@@ -20,7 +20,7 @@ All the rows of the generated CSV files have the same number of columns. The fir
 
 ## CSV Extracted Data Description
 The information extracted in each of the fields of all the CSVs is detailed below:
-- [ROM File](https://github.com/millanzarreta/soerominfo/wiki)
+- [ROM File](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-ROM-File)
 - [NPC Monsters](https://github.com/millanzarreta/soerominfo/wiki)
 - [Ingredients](https://github.com/millanzarreta/soerominfo/wiki)
 - [Alchemy](https://github.com/millanzarreta/soerominfo/wiki)
