@@ -18,7 +18,7 @@ The CSV format is a delimited text file that uses a comma (*,*) to separate valu
 
 All the rows of the generated CSV files have the same number of columns. The first row of the CSV file contains the identification name of each data column, while the following rows already contain the data extracted from the ROM.
 
-## CSV File Description
+## CSV Extracted Data Description
 The information extracted in each of the fields of all the CSVs is detailed below:
 - [ROM File](https://github.com/millanzarreta/soerominfo/wiki)
 - [NPC Monsters](https://github.com/millanzarreta/soerominfo/wiki)
