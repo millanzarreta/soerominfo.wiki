@@ -70,7 +70,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > This field contains the memory address where it is stored if the user has learned this alchemy formula. This memory address refers to a single byte.
 
 - **Learned Alchemy Flags (Bit weights)**
-> The memory address mentioned above refers to a single byte (8 bits). Only 1 bit is needed to indicate if the user has (**1**) or has not (**0**) learned the alchemy formula, so this byte has the capacity to indicate if up to 8 alchemy formulas have been learned. As the memory address of this byte is the same for these spells, the value of this field (*Bit weights*) is necessary to indicate which bit is the one that points to this alchemy formula. 
+> The memory address mentioned above refers to a single byte (8 bits). Only 1 bit is needed to indicate if the user has (**1**) or has not (**0**) learned the alchemy formula, so this byte has the capacity to indicate if up to 8 alchemy formulas have been learned. As the memory address of this byte is the same for these spells, the value of this field (*Bit weights*) is necessary to indicate which bit is the one that points to this alchemy formula.
 
 - **[PTR] Behaviour Script**
 > Pointer to the Alchemy Formula Behaviour Script function (the address in ROM where the Alchemy Behaviour Script is located).
