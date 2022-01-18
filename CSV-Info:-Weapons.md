@@ -1,4 +1,4 @@
-This CSV contains information about the Weapons in the game. In Hack ROMs, usually, to modify the damage or properties of the weapons, the values ​​indicated in this file are modified, but on other occasions, some function is added or changed that modifies the values at runtime, without the need to modify these values, keep it consider. 
+This CSV contains information about the Weapons in the game. In Hack ROMs, usually, to modify the base damage or properties of the weapons, the values ​​indicated in this file are modified, but on other occasions, some function is added or changed that modifies the values at runtime, without the need to modify these values, keep it consider. 
 
 A lot of info about the Weapons has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
