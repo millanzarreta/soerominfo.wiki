@@ -2,7 +2,7 @@ This CSV contains information about the Ingredients in the game. These ingredien
 
 A lot of info about the Ingredients has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
-This CSV contains usually **22 rows** (may vary) of extracted data and a total of **6 columns**.
+This CSV contains usually **22 rows** (may vary) of extracted data and a total of **6 columns**. Each row refers to a different ingredient.
 
 **Suffix added to the CSV file:**
 > *_ingredientsinfo*
