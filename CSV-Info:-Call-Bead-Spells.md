@@ -1,6 +1,6 @@
-This CSV contains information about the Call Bead spells in the game.
+This CSV contains information about the Call Bead Spells in the game.
 
-A lot of info about the Call Bead spells has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
+A lot of info about the Call Bead Spells has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
 This CSV contains usually **16 rows** (may vary) of extracted data and a total of **13 columns**. Each row refers to a different call bead spell.
 
@@ -10,13 +10,13 @@ This CSV contains usually **16 rows** (may vary) of extracted data and a total o
 Detail of the data extracted for each column and a detailed description of it:
 
 - **Index**
-> The index of the Call Bead spell, starting in **0**.
+> The index of the Call Bead Spell, starting in **0**.
 
 - **Call Bead Spell Name**
-> The name of the Call Bead spell. This is the name displayed in the game in the menus and texts that refer to this call bead spell.
+> The name of the Call Bead Spell. This is the name displayed in the game in the menus and texts that refer to this call bead spell.
 
 - **Spell Might Value**
-> The base power of the Call Bead spell. The higher the value, the greater the effect (damage/healing), although the final effect will normally depend on other factors as well.
+> The base power of the Call Bead Spell. The higher the value, the greater the effect (damage/healing), although the final effect will normally depend on other factors as well.
 
 - **TargetFlags**
 > Flag that determines who this spell can be cast on. Really funny and unexpected things can happen if this parameter is changed! (also some bugs).
