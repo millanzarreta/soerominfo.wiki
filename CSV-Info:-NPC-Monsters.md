@@ -2,7 +2,7 @@ This CSV contains information about the NPC Monsters in the game. In Hack ROMs, 
 
 A lot of info about the NPC Monsters has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
-This CSV contains usually **91 rows** (may vary) of extracted data and a total of **28 columns**.
+This CSV contains usually **91 rows** (may vary) of extracted data and a total of **28 columns**. Each row refers to a different NPC monster.
 
 **Suffix added to the CSV file:**
 > *_npcinfo*
