@@ -2,7 +2,7 @@ This CSV contains information about the Weapons in the game. In Hack ROMs, usual
 
 A lot of info about the Weapons has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
-This CSV contains usually **15 rows** (may vary) of extracted data and a total of **27 columns**. Each row refers to a different NPC monster.
+This CSV contains usually **15 rows** (may vary) of extracted data and a total of **27 columns**. Each row refers to a different Weapons.
 
 **Suffix added to the CSV file:**
 > *_weaponinfo*
