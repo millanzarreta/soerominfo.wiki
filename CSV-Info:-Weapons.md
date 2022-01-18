@@ -87,7 +87,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The purpose of this value is currently unknown. It is the value number **16** of a list of unknown values.
 
 - **[PTR] Data Info**
-> Pointer to the Alchemy Formula Name (the address in ROM where the Weapon data info is located).
+> Pointer to the Weapon Data Info (the address in ROM where the Weapon data info is located).
 
 - **[PTR] Weapon Name**
 > Pointer to the Weapon Name (the address in ROM where the Weapon name string is located).
