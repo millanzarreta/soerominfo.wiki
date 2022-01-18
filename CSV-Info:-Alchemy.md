@@ -39,28 +39,32 @@ Detail of the data extracted for each column and a detailed description of it:
 > - `(unknown)`
 
 - **Ingredient1 Index**
-> XXXXXXXXXX
+> All alchemy spells use two ingredients. This is the index of the ingredient number **1** of the alchemy formula.
 
 - **Ingredient2 Index**
-> XXXXXXXXXX
+> All alchemy spells use two ingredients. This is the index of the ingredient number **2** of the alchemy formula.
 
 - **Ingredient1 Name**
-> XXXXXXXXXX
+> This is the name of the ingredient number **1** of the alchemy formula mentioned above.
 
 - **Ingredient2 Name**
-> XXXXXXXXXX
+> This is the name of the ingredient number **2** of the alchemy formula mentioned above.
 
 - **Ingredient1 Cost**
-> XXXXXXXXXX
+> The amount of ingredient number **1** that the alchemy formula consumes per use.
 
 - **Ingredient2 Cost**
-> XXXXXXXXXX
+> The amount of ingredient number **2** that the alchemy formula consumes per use.
 
 - **Influence Type**
-> XXXXXXXXXX
+> Integer representing the influence type of the alchemy formula. Although this categorization has not been ultimately used in the game, it is present in the ROM data. This parameter classifies an alchemy formula as a *direct attack* spell, a *healing* spell, or a miscellaneous (*other*) spell.
 
 - **Influence Type Desc**
-> XXXXXXXXXX
+> String que describe el tipo de influencia de la fórmula de alquimia. Su valor puede ser:
+> - `Direct Attack`
+> - `Healing`
+> - `Other`
+> - `(unknown)`
 
 - **Learned Alchemy Flags (Addresses)**
 > XXXXXXXXXX
