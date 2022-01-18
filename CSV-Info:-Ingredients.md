@@ -12,17 +12,17 @@ Detail of the data extracted for each column and a detailed description of it:
 - **Index**
 > The index of the Ingredient, starting in **0**.
 
-- **Ingredient Name
+- **Ingredient Name**
 > The name of the Ingredient. This is the name displayed in the game in the menus and texts that refer to the ingredient.
 
-- **Graphic Setup
+- **Graphic Setup**
 > Related to the graphics setup of the Ingredient. I do not know more specific details of its function. 
 
-- **[PTR] Sprite Info
+- **[PTR] Sprite Info**
 > Pointer to the Ingredient Sprite Info (the address in ROM where the Ingredient Sprite Info is located).
 
-- **[PTR] Sprite
+- **[PTR] Sprite**
 > Pointer to the Ingredient Sprite (the address in ROM where the Ingredient Sprite is located).
 
-- **[PTR] Ingredient Name
+- **[PTR] Ingredient Name**
 > Pointer to the NPC Name (the address in ROM where the Ingredient name string is located).
