@@ -13,7 +13,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The index of the Ingredient, starting in **0**.
 
 - **Ingredient Name**
-> The name of the Ingredient. This is the name displayed in the game in the menus and texts that refer to the ingredient.
+> The name of the Ingredient. This is the name displayed in the game in the menus and texts that refer to this ingredient.
 
 - **Graphic Setup**
 > Related to the graphics setup of the Ingredient. I do not know more specific details of its function. 
