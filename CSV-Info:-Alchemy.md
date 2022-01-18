@@ -2,7 +2,7 @@ This CSV contains information about the Alchemy formulas in the game.
 
 A lot of info about the Alchemy formulas has been obtained from this page: https://datacrystal.romhacking.net/wiki/Secret_of_Evermore:ROM_map
 
-This CSV contains usually **35 rows** (may vary) of extracted data and a total of **22 columns**.
+This CSV contains usually **35 rows** (may vary) of extracted data and a total of **22 columns**. Each row refers to a different alchemy formula.
 
 **Suffix added to the CSV file:**
 > *_alchemyinfo*
