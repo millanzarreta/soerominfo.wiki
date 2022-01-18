@@ -13,12 +13,12 @@ When a proper SoE ROM is passed to this program, it will generate several files 
 
 Passing an incorrect non-ROM file as input to the program will normally display an error message, although it can occasionally run with unforeseen results, causing a crash or unreadable output files. The latter will happen especially if a ROM from a non-SoE game is passed to the program, for which all the extracted information is invalid, except perhaps the *ROM Info* if the execution does not fail. 
 
-# CSV Format
+## CSV Format
 The CSV format is a delimited text file that uses a comma (*,*) to separate values. If you prefer to use another character as a separator instead of the comma, this can be specified to the program with the *-s &lt;char&gt;* or *--spacer &lt;char&gt;* parameter. To delimit text strings within the CSV, double quotes (*"*) are used at the start and the end of the string, this behavior cannot be modified.
 
 All the rows of the generated CSV files have the same number of columns. The first row of the CSV file contains the identification name of each data column, while the following rows already contain the data extracted from the ROM.
 
-# CSV File Description
+## CSV File Description
 The information extracted in each of the fields of all the CSVs is detailed below:
 - [ROM File](https://github.com/millanzarreta/soerominfo/wiki)
 - [NPC Monsters](https://github.com/millanzarreta/soerominfo/wiki)
