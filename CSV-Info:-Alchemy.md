@@ -60,32 +60,32 @@ Detail of the data extracted for each column and a detailed description of it:
 > Integer representing the influence type of the alchemy formula. Although this categorization has not been ultimately used in the game, it is present in the ROM data. This parameter classifies an alchemy formula as a *direct attack* spell, a *healing* spell, or a miscellaneous (*other*) spell.
 
 - **Influence Type Desc**
-> String que describe el tipo de influencia de la fórmula de alquimia. Su valor puede ser:
+> String that describes the type of influence of the alchemy formula. Its value can be:
 > - `Direct Attack`
 > - `Healing`
 > - `Other`
 > - `(unknown)`
 
 - **Learned Alchemy Flags (Addresses)**
-> XXXXXXXXXX
+> This field contains the memory address where it is stored if the user has learned this alchemy formula. This memory address refers to a single byte.
 
 - **Learned Alchemy Flags (Bit weights)**
-> XXXXXXXXXX
+> The memory address mentioned above refers to a single byte (8 bits). Only 1 bit is needed to indicate if the user has (**1**) or has not (**0**) learned the alchemy formula, so this byte has the capacity to indicate if up to 8 alchemy formulas have been learned. As the memory address of this byte is the same for these spells, the value of this field (*Bit weights*) is necessary to indicate which bit is the one that points to this alchemy formula. 
 
 - **[PTR] Behaviour Script**
-> XXXXXXXXXX
+> Pointer to the Alchemy Formula Behaviour Script function (the address in ROM where the Alchemy Behaviour Script is located).
 
 - **[PTR] Invocation Script**
-> XXXXXXXXXX
+> Pointer to the Alchemy Formula Invocation Script function (the address in ROM where the Alchemy Invocation Script is located).
 
 - **[PTR] Sprite Info**
-> XXXXXXXXXX
+> Pointer to the Alchemy Formula Sprite Info (the address in ROM where the Alchemy Sprite Info is located).
 
 - **Unknown maybe Sprite related**
-> XXXXXXXXXX
+> The purpose of this value is currently unknown. It is speculated that it may be related to its Sprite.
 
 - **[PTR] Alchemy Name**
-> XXXXXXXXXX
+> Pointer to the Alchemy Formula Name (the address in ROM where the Alchemy name string is located).
 
 - **[PTR] Alchemy Description**
-> XXXXXXXXXX
+> Pointer to the Alchemy Formula Description (the address in ROM where the Alchemy description string is located).
