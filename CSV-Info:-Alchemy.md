@@ -22,7 +22,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The base power of the Alchemy formula. The higher the value, the greater the effect (damage/healing), although the final effect usually will depend on the level of the formula.
 
 - **TargetFlags**
-> Flag that determines who this spell can be cast on. Really funny and unexpected things can happen if this parameter is changed! (also some bugs)
+> Flag that determines who this spell can be cast on. Really funny and unexpected things can happen if this parameter is changed! (also some bugs).
 
 - **TargetFlags Description**
 > String with the description of the TargetFlags mentioned above. The possible values are:
