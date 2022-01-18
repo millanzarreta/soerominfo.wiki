@@ -1,4 +1,4 @@
-# [Wiki][Home] Secret of Evermore Rom Info
+# [Home] Secret of Evermore Rom Info
 This Wiki will explain various features of the program and especially the meaning of the data extracted from the ROMs.
 
 ## ROM Support and I/O Information
