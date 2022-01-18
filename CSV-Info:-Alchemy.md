@@ -10,7 +10,7 @@ This CSV contains usually **35 rows** (may vary) of extracted data and a total o
 Detail of the data extracted for each column and a detailed description of it:
 
 - **Index**
-> The index of the Alchemy formula, starting in 0.
+> The index of the Alchemy formula, starting in **0**.
 
 - **Alchemy Name**
 > The name of the Alchemy formula. This is the name displayed in the game in the menus and texts that refer to this alchemy formula.
