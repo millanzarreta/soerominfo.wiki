@@ -56,7 +56,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > - `(UNKNOWN_FLAGS)`
 
 - **Attack Properties**
-> Si *0* el ataque es normal. Si es diferente de *0*, el ataque tiene características especiales.
+> If *0* the attack is normal. If it is different from *0*, the attack has special characteristics.
 
 - **Attack Properties Desc**
 > String describing the NPC's attack properties mentioned above. The possible values are the following:
