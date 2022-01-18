@@ -60,7 +60,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > Integer representing the influence type of the alchemy formula. Although this categorization has not been ultimately used in the game, it is present in the ROM data. This parameter classifies an alchemy formula as a *direct attack* spell, a *healing* spell, or a miscellaneous (*other*) spell.
 
 - **Influence Type Desc**
-> String that describes the influence type of the aforementioned alchemy formula. Its value can be:
+> String that describes the aforementioned influence type of the alchemy formula. Its value can be:
 > - `Direct Attack`
 > - `Healing`
 > - `Other`
