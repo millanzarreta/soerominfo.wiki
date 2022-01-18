@@ -30,4 +30,4 @@ The information extracted in each of the fields of all the CSVs is detailed belo
 - [Call Bead Spells](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Call-Bead-Spells)
 - [Weapons](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Weapons)
 - [Armors](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Armors)
-- [Boy & Dog](https://github.com/millanzarreta/soerominfo/wiki)
+- [Boy & Dog](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Boy-&-Dog)
