@@ -13,7 +13,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The index of the Unit. **0** is the index of the *Boy*, **1** is the index of the *Dog*.
 
 - **Unit Name**
-> Name of the Unit. The value can be **Boy** or **Dog*.
+> Name of the Unit. The value can be **Boy** or **Dog**.
 
 - **Exp Needed Per Level [00..98]**
 > A total of 99 values, one for each level. Each value indicates the amount of total accumulated Experience that is needed to get to the next level. As an example, `Exp Needed Per Level [01]` indicates the total accumulated Experience that must be obtained to get from level 1 to 2.
