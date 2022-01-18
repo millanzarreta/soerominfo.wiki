@@ -27,7 +27,7 @@ The information extracted in each of the fields of all the CSVs is detailed belo
 - [NPC Monsters](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-NPC-Monsters)
 - [Ingredients](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Ingredients)
 - [Alchemy](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Alchemy)
-- [Call Bead](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Call-Bead)
+- [Call Bead Spells](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Call-Bead-Spells)
 - [Weapons](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Weapons)
 - [Armors](https://github.com/millanzarreta/soerominfo/wiki/CSV-Info:-Armors)
 - [Boy & Dog](https://github.com/millanzarreta/soerominfo/wiki)
