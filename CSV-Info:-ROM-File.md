@@ -55,17 +55,17 @@ Detail of the data extracted for each column and a detailed description of it:
 > The video type (NTSC, PAL, or SECAM) of the region mentioned above.
 
 - **Map Mode**
-> One byte `[0x00FFD5]` that determines how the mapping should be in the ROM image. It also determines if the ROM is a *FastROM* or not. Format of the byte: *xx1A xxxB*. If both *A* bits are set, *FastROM* is set. If *B* is set, the ROM is *HiROM*. *x* is most likely unused.
+> One byte `[0x00FFD5]` that determines how the mapping should be in the ROM image. It also determines if the ROM is a *FastROM* or not. Format of the byte: *xx1AxxxB*. If both *A* bits are set, *FastROM* is set. If *B* is set, the ROM is *HiROM*. *x* is most likely unused.
 
 - **Map Mode Desc**
 > String with the description of the Map Mode mentioned above, the possible values are:
-> - `LoROM` for *0x20* `0010 0000`
-> - `HiROM` for *0x21* `0010 0001`
-> - `SA-1 ROM` for *0x23* `0010 0011`
-> - `LoROM + FastROM` for *0x30* `0011 0000`
-> - `HiROM + FastROM` for *0x31* `0011 0001`
-> - `ExLoROM` for *0x32* `0011 0010`
-> - `ExHiROM` for *0x35* `0011 0101`
+> - `LoROM` for `00100000` `(0x20)`
+> - `HiROM` for `00100001` `(0x21)`
+> - `SA-1 ROM` for `00100011` `(0x23)`
+> - `LoROM + FastROM` for `00110000` `(0x30)`
+> - `HiROM + FastROM` for `00110001` `(0x31)`
+> - `ExLoROM` for `00110010` `(0x32)`
+> - `ExHiROM` for `00110101` `(0x35)`
 > - `(unknown)` for any other value
 
 - **Type Code**
