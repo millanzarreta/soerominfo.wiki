@@ -59,13 +59,13 @@ Detail of the data extracted for each column and a detailed description of it:
 
 - **Map Mode Desc**
 > String with the description of the Map Mode mentioned above, the possible values are:
-> - `LoROM` for `00100000` `(0x20)`
-> - `HiROM` for `00100001` `(0x21)`
-> - `SA-1 ROM` for `00100011` `(0x23)`
-> - `LoROM + FastROM` for `00110000` `(0x30)`
-> - `HiROM + FastROM` for `00110001` `(0x31)`
-> - `ExLoROM` for `00110010` `(0x32)`
-> - `ExHiROM` for `00110101` `(0x35)`
+> - `LoROM` for `00100000` `($20)`
+> - `HiROM` for `00100001` `($21)`
+> - `SA-1 ROM` for `00100011` `($23)`
+> - `LoROM + FastROM` for `00110000` `($30)`
+> - `HiROM + FastROM` for `00110001` `($31)`
+> - `ExLoROM` for `00110010` `($32)`
+> - `ExHiROM` for `00110101` `($35)`
 > - `(unknown)` for any other value
 
 - **Type Code**
