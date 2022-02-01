@@ -19,7 +19,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > Size in bytes of the header of a Headered ROM (usually **512**). The value of this field is **0** for Unheadererd ROMs.
 
 - **Valid fixed values**
-> Values from `[0x00FFB6-0x00FFBC]` (7 bytes) should be fixed **$00**. The value of this field is **1** if these are the valid fixed values, **0** otherwise.
+> Values from `[0x00FFB6-0x00FFBC]` (7 bytes) should be fixed **$00**. The value of this field is **1** if these bytes are the valid **$00** fixed values, **0** otherwise.
 
 - **ROM Checksum**
 > The ROM checksum written in the ROM itself `[0x00FFDE-0x00FFDF]` (2 bytes).
@@ -43,7 +43,7 @@ Detail of the data extracted for each column and a detailed description of it:
 > The internal ROM name `[0x00FFC0-0x00FFE0]` (21 bytes).
 
 - **Version**
-> Version number of the ROM image. 1.0 for initial releases, increased as a developer makes changes. `[0x00FFDB]` (1 byte).
+> Version number of the ROM image. **1.0** for initial releases, increased as a developer makes changes. `[0x00FFDB]` (1 byte).
 
 - **Region**
 > A single byte `[0x00FFD9]` with the region of the game, also known as destination code.
@@ -58,7 +58,13 @@ Detail of the data extracted for each column and a detailed description of it:
 > One byte `[0x00FFD5]` that determines how the mapping should be in the ROM image. It also determines if the ROM is a *FastROM* or not. Format of the byte: *xx1AxxxB*. If both *A* bits are set, *FastROM* is set. If *B* is set, the ROM is *HiROM*. *x* is most likely unused.
 
 - **Map Mode Desc**
-> String with the description of the Map Mode mentioned above, the possible values are: *LoROM*, *HiROM*, *SA-1 ROM*, *LoROM + FastROM*, *HiROM + FastROM*, *ExLoROM*, and *ExHiROM*.
+> String with the description of the Map Mode mentioned above, the possible values are:
+> - *LoROM*
+> - *HiROM*
+> - *SA-1 ROM*
+> - *LoROM + FastROM*
+> - *HiROM + FastROM*
+> - *ExLoROM*, and *ExHiROM*.
 
 - **Type Code**
 > This byte `[0x00FFD6]` determines what the ROM has, such as SRAM, RAM, and enhancement chips.
